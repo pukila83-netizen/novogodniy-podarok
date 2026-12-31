@@ -347,5 +347,63 @@ function compliment(){
  document.getElementById('result').textContent=arr[Math.floor(Math.random()*arr.length)];
 }
 </script>
+  
+<section style="
+  text-align:center;
+  padding:35px 15px;
+  margin:30px auto;
+  max-width:650px;
+  border:1px solid #f8d98b;
+  border-radius:25px;
+  background:#ffffff12;
+  color:#fff8e9;
+">
+  <div style="font-size:45px">📸❤️</div>
+
+  <h2 style="color:#f8d98b">
+    Наши самые тёплые воспоминания
+  </h2>
+
+  <p>Мамочка, это особенный момент нашей семьи!</p>
+
+  <button
+    onclick="
+      document.getElementById('familyPhoto').style.display='block';
+      this.style.display='none';
+    "
+    style="
+      padding:15px 25px;
+      border:0;
+      border-radius:30px;
+      background:#f8d98b;
+      color:#18372d;
+      font-weight:bold;
+      font-size:16px;
+      cursor:pointer;
+    "
+  >
+    💗 Открыть наше семейное фото
+  </button>
+
+  <div id="familyPhoto" style="display:none;margin-top:20px">
+    <img
+      src="https://drive.google.com/thumbnail?id=1EooyJHsndoQKX86SXHU8WjqoyDojy8Ar&sz=w1200"
+      alt="Наша любимая семья"
+      style="
+        width:100%;
+        max-width:500px;
+        border-radius:20px;
+        border:3px solid #f8d98b;
+        box-shadow:0 10px 35px #0005;
+      "
+    >
+
+    <h3 style="color:#f8d98b">
+      Самые дорогие люди — рядом! ❤️
+    </h3>
+
+    <p>Пусть таких счастливых моментов будет ещё очень много!</p>
+  </div>
+</section>
 </body>
 </html>
